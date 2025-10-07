@@ -23,3 +23,39 @@ mammography: 乳房攝影術
 mammogram: 乳房X光片
 cardiologist: 心臟科醫師
 nephrologist: 腎臟科醫師
+
+[3. Word roots]
+dentist: 牙醫師
+glossitis: 舌炎
+lingual nerve: 舌神經
+gingivitis: 牙齦炎
+encephalitis: 腦炎
+gastritis: 胃炎
+gastroenteritis: 腸胃炎
+colitis: 結腸炎
+megacolon: 巨結腸症
+proctitis: 直腸炎
+proctologist: 直腸科醫師
+hepatitis: 肝炎
+hepatomegaly: 肝腫大
+nephrosis: 腎病變
+renal artery: 腎動脈
+orchiditis: 睪丸炎
+orchidectomy: 睪丸切除術
+oophorectomy: 卵巢切除術
+hysterectomy: 子宮切除術
+endometritis: 子宮內膜炎
+hysterosalpingogram: 子宮輸卵管攝影（檢查）
+dermatitis: 皮膚炎
+mammography: 乳房攝影術
+mastectomy: 乳房切除術
+osteoporosis: 骨質疏鬆症
+electrocardiogram: 心電圖
+cystitis: 膀胱炎
+rhinitis: 鼻炎
+phlebitis: 靜脈炎
+phlebotomy: 靜脈切開術（放血術）
+pneumonitis: 肺炎（肺組織發炎）
+pulmonologist: 呼吸科醫師
+hematologist: 血液科醫師
+anemia: 貧血
