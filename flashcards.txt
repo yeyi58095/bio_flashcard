@@ -1,0 +1,25 @@
+[1. Basic_Des Moines]
+inflammation: 發炎
+myocarditis: 心肌炎
+endocarditis: 心內膜炎
+pericarditis: 心包炎
+cardiologist: 心臟科醫師
+cardiomyopathy: 心肌症
+cardiomegaly: 心臟肥大
+
+[2. Useful prefix and suffix]
+tonsillitis: 扁桃腺炎
+appendicitis: 闌尾炎
+cyanosis: 發紺
+appendectomy: 闌尾切除術
+tonsillectomy: 扁桃腺切除術
+tracheotomy: 氣管切開術
+colostomy: 結腸造口術
+microstomia: 小口症
+macrostomia: 大口症
+megacolon: 巨結腸症
+colonoscopy: 結腸鏡檢查
+mammography: 乳房攝影術
+mammogram: 乳房X光片
+cardiologist: 心臟科醫師
+nephrologist: 腎臟科醫師
