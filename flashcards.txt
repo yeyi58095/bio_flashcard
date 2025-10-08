@@ -59,3 +59,64 @@ pneumonitis: 肺炎（肺組織發炎）
 pulmonologist: 呼吸科醫師
 hematologist: 血液科醫師
 anemia: 貧血
+
+[CIRCULATORY SYSTEM TERMS]
+Endocarditis: 心內膜炎
+myocarditis: 心肌炎
+pericarditis: 心包炎
+Bradycardia: 心搏過緩
+tachycardia: 心搏過速
+Angiography: 血管攝影術
+angiogram: 血管造影片
+venogram: 靜脈造影片
+phlebitis: 靜脈炎
+hemostasis: 止血
+hemostat: 止血鉗
+erythrocytes: 紅血球
+leukocytes: 白血球
+hypoxemia: 低血氧症
+hematosalpinx: 輸卵管積血
+
+[CIRCULATORY SYSTEM DISEASES]
+Atherosclerosis: 動脈粥狀硬化
+Myocardial infarction: 心肌梗塞
+Mitral prolapse: 二尖瓣脫垂
+stenosis: 狹窄
+regurgitation: 逆流
+angina pectoris: 心絞痛
+arrhythmia: 心律不整
+dysrhythmia: 心律異常
+ischemia: 缺血
+
+[CIRCULATORY SYSTEM PROCEDURES]
+Cardiologist: 心臟科醫師
+Hematologist: 血液科醫師
+electrocardiogram: 心電圖
+echocardiography: 心臟超音波檢查
+cardiac catheterization: 心導管檢查
+phlebotomist: 採血技術員
+venipuncturist: 靜脈穿刺技術員
+
+[ODD AND ENDS]
+leukemia: 白血病
+melanoma: 黑色素瘤
+cyanosis: 發紺（缺氧導致皮膚發藍）
+xanthoma: 黃瘤
+adenoma: 腺瘤
+lipoma: 脂肪瘤
+myoma: 肌瘤
+lymphoma: 淋巴瘤
+carcinoma: 癌（上皮性惡性腫瘤）
+osteoma: 骨瘤
+endoscopy: 內視鏡檢查
+perianal: 肛門周圍的
+circumcise: 行包皮環切術
+retrosternal: 胸骨後的
+epidermis: 表皮
+transurethral: 經尿道的
+intravenous: 靜脈內的
+subclavian: 鎖骨下的
+
+
+
+
