@@ -117,6 +117,21 @@ transurethral: 經尿道的
 intravenous: 靜脈內的
 subclavian: 鎖骨下的
 
+[DIGESTIVE SYSTEM TERMS]
+Hepatitis: 肝炎
+Cholecystitis: 膽囊炎
+cholecystectomy: 膽囊切除術
+emesis: 嘔吐
+emetic: 催吐劑
+antiemetic: 止吐藥
+Cholelithotomy: 膽結石切開術
+laparotomy: 剖腹術
+abdominocentesis: 腹腔穿刺術
+cholelithotripsy: 膽結石碎石術
+diarrhea: 腹瀉
+cholelithiasis: 膽結石症
+
+
 
 
 
