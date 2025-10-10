@@ -131,7 +131,53 @@ cholelithotripsy: 膽結石碎石術
 diarrhea: 腹瀉
 cholelithiasis: 膽結石症
 
+[DIGESTIVE SYSTEM DISEASES]
+Gastroesophageal Reflux Disease: 胃食道逆流疾病
+Jaundice: 黃疸
+Diverticulosis: 憩室病
+diverticulitis: 憩室炎
+cirrhosis: 肝硬化
+portal hypertension: 門脈高壓症
+esophageal varices: 食道靜脈曲張
+dysphagia: 吞嚥困難
+Crohn's disease: 克隆氏症（區域性腸炎）
+peritonitis: 腹膜炎
 
+[DIGESTIVE SYSTEM PROCEDURES/SPECIALISTS]
+Gastroenterologist: 腸胃科醫師
+proctologist: 直腸科醫師
+upper GI series: 上消化道攝影
+Lower GI series: 下消化道攝影
+endoscopy: 內視鏡檢查
+ultrasonography: 超音波檢查
 
+[NERVOUS SYSTEM TERMS]
+Encephalitis: 腦炎
+Anencephalic: 無腦畸形的
+Meningitis: 腦膜炎
+Myelogram: 脊髓造影
+Neuroma: 神經瘤
+Dyslexia: 閱讀障礙
+Meningomyelocele: 脊髓脊膜膨出
+encephalopathy: 腦病變
+neuropathy: 神經病變
+aplasia: 發育不全
+hyperplasia: 過度增生
+hemiplegia: 半身不遂
+quadriplegia: 四肢癱瘓
 
+[NERVOUS SYSTEM DISEASES]
+Multiple Sclerosis: 多發性硬化症
+Cerebrovascular accident: 腦血管意外（中風）
+Transient Ischemic Attack: 短暫性腦缺血發作
+Epilepsy: 癲癇
+Aphasia: 失語症
+
+[NERVOUS SYSTEM PROCEDURES]
+Neurologist: 神經科醫師
+Lumbar (spinal) puncture or tap: 腰椎穿刺（脊髓穿刺）
+Brain scan: 腦部掃描
+electroencephalography: 腦電圖檢查
+computed tomography: 電腦斷層掃描（CT）
+magnetic resonance imaging: 核磁共振影像（MRI）
 
